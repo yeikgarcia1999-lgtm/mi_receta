@@ -33,5 +33,10 @@ Nombre del plato: costilla
 9. Dejar cocinar durante aproximadamente 15 minutos, verificando que los ingredientes estén bien cocidos.
 10. Finalmente, servir y disfrutar de esta deliciosa preparación.
 
+Dejar reposar durante 5 minutos antes de servir para que los sabores se integren mejor
+
 
 # porciones: 4 personas.
+
+
+
